@@ -56,7 +56,7 @@ Configures static website hosting for an S3 bucket with index/error documents an
 
 ```hcl
 module "website_config" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-website-configuration-aws.git?ref=v1.1.0"
 
   context   = module.this.context
   bucket_id = module.bucket.bucket_id
